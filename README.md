@@ -86,3 +86,7 @@ docker-compose up -d --scale n8n-worker=3
 * **Binary Data/Files:** Stored in the `n8n` volume (`./n8n_data`).
 
 Make sure to back up both local directories regularly.
+
+## 📄 Official Docs 
+For more details:
+https://docs.n8n.io/hosting/
